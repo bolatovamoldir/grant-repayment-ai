@@ -1,0 +1,298 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="Страница-1" id="lfDO82vQoZUzb_SpjzgU">
+    <mxGraphModel dx="1241" dy="677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" plantUmlData="{&#xa;  &quot;data&quot;: &quot;@startuml\ntop to bottom direction\nskinparam dpi 160\nskinparam shadowing false\nskinparam roundcorner 10\nskinparam defaultFontName Arial\nskinparam defaultFontSize 11\nskinparam nodesep 55\nskinparam ranksep 65\n\nskinparam rectangle {\n  BackgroundColor #F8FAFC\n  BorderColor #1E40AF\n  FontColor #0F172A\n}\n\nrectangle \&quot;&lt;b&gt;01. Кіру экраны&lt;/b&gt;\\n(Талап: Т1)\&quot; as S1\nrectangle \&quot;&lt;b&gt;02. Басты бет: Грант кабинеті&lt;/b&gt;\\n(Талап: Т1, Т6)\&quot; as S2\nrectangle \&quot;&lt;b&gt;03. Өтеу өтінімін беру формасы&lt;/b&gt;\\n(Талап: Т2, Т3, Т4)\&quot; as S3\nrectangle \&quot;&lt;color:#FFFFFF&gt;&lt;b&gt;04. Қате хабарламасы: Sequence alt&lt;/b&gt;\\n(Талап: Т3)&lt;/color&gt;\&quot; as S4 #DC2626\nrectangle \&quot;&lt;b&gt;05. Өтінімдер тізімі және ЖИ болжамы&lt;/b&gt;\\n(Талап: Т4, Т5, Т6)\&quot; as S5\nrectangle \&quot;&lt;b&gt;06. Аналитикалық есеп және профиль&lt;/b&gt;\\n(Талап: Т7, Т8)\&quot; as S6\n\nS1 --&gt; S2 : «Кіру» батырмасы\nS2 --&gt; S1 : «Шығу» батырмасы\nS2 --&gt; S3 : «Өтінім беру» батырмасы\nS3 --&gt; S5 : «Жіберу» (деректер дұрыс)\nS3 --&gt; S4 : «Жіберу» (қате болса / alt)\nS4 --&gt; S3 : «Түзетуге қайту» батырмасы\nS2 --&gt; S5 : «Өтінімдер тізімі» батырмасы\nS5 --&gt; S2 : «Басты бетке» сілтемесі\nS2 --&gt; S6 : «Есептер және профиль» батырмасы\nS6 --&gt; S2 : «Басты бетке» сілтемесі\n@enduml&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="8hWvTxlDAYF0hS3_xBjG-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;01. Кіру экраны&lt;/b&gt;&lt;br&gt;(Талап: Т1)" plantUmlId="n_0" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;01. Кіру экраны&lt;/b&gt;&lt;br&gt;(Талап: Т1)" id="8hWvTxlDAYF0hS3_xBjG-2">
+          <mxCell parent="8hWvTxlDAYF0hS3_xBjG-1" style="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="146" x="504.58000000000004" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;02. Басты бет: Грант кабинеті&lt;/b&gt;&lt;br&gt;(Талап: Т1, Т6)" plantUmlId="n_1" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;02. Басты бет: Грант кабинеті&lt;/b&gt;&lt;br&gt;(Талап: Т1, Т6)" id="8hWvTxlDAYF0hS3_xBjG-3">
+          <mxCell parent="8hWvTxlDAYF0hS3_xBjG-1" style="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="245" x="455.40999999999997" y="155" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;03. Өтеу өтінімін беру формасы&lt;/b&gt;&lt;br&gt;(Талап: Т2, Т3, Т4)" plantUmlId="n_2" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;03. Өтеу өтінімін беру формасы&lt;/b&gt;&lt;br&gt;(Талап: Т2, Т3, Т4)" id="8hWvTxlDAYF0hS3_xBjG-4">
+          <mxCell parent="8hWvTxlDAYF0hS3_xBjG-1" style="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="256" x="113.5" y="280" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;04. Қате хабарламасы: Sequence alt&lt;/b&gt;&lt;/font&gt;&lt;br&gt;(Талап: Т3)" plantUmlId="n_3" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#DC2626;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;04. Қате хабарламасы: Sequence alt&lt;/b&gt;&lt;/font&gt;&lt;br&gt;(Талап: Т3)" id="8hWvTxlDAYF0hS3_xBjG-5">
+          <mxCell parent="8hWvTxlDAYF0hS3_xBjG-1" style="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#DC2626;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="276" x="103.34" y="405" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;05. Өтінімдер тізімі және ЖИ болжамы&lt;/b&gt;&lt;br&gt;(Талап: Т4, Т5, Т6)" plantUmlId="n_4" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;05. Өтінімдер тізімі және ЖИ болжамы&lt;/b&gt;&lt;br&gt;(Талап: Т4, Т5, Т6)" id="8hWvTxlDAYF0hS3_xBjG-6">
+          <mxCell parent="8hWvTxlDAYF0hS3_xBjG-1" style="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="299" x="432.4" y="405" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;06. Аналитикалық есеп және профиль&lt;/b&gt;&lt;br&gt;(Талап: Т7, Т8)" plantUmlId="n_5" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;06. Аналитикалық есеп және профиль&lt;/b&gt;&lt;br&gt;(Талап: Т7, Т8)" id="8hWvTxlDAYF0hS3_xBjG-7">
+          <mxCell parent="8hWvTxlDAYF0hS3_xBjG-1" style="rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#1E40AF;whiteSpace=wrap;fontSize=11;shadow=0;fontColor=#0F172A;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="287" x="854.5400000000001" y="280" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Кіру» батырмасы" plantUmlId="e_6" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Кіру» батырмасы" id="8hWvTxlDAYF0hS3_xBjG-8">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-2" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-3">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-12" y="2" as="offset" />
+              <Array as="points">
+                <mxPoint x="521.6700000000001" y="109" />
+              </Array>
+              <mxPoint x="553.25" y="79" as="sourcePoint" />
+              <mxPoint x="537.08" y="155" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Шығу» батырмасы" plantUmlId="e_7" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Шығу» батырмасы" id="8hWvTxlDAYF0hS3_xBjG-9">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-3" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-2">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1" y="3" as="offset" />
+              <Array as="points">
+                <mxPoint x="667.1700000000001" y="109" />
+              </Array>
+              <mxPoint x="618.75" y="155" as="sourcePoint" />
+              <mxPoint x="601.9100000000001" y="79" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Өтінім беру» батырмасы" plantUmlId="e_8" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Өтінім беру» батырмасы" id="8hWvTxlDAYF0hS3_xBjG-10">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-3" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="71" y="30" as="offset" />
+              <Array as="points">
+                <mxPoint x="241.49999999999997" y="234" />
+              </Array>
+              <mxPoint x="496.2500000000001" y="204" as="sourcePoint" />
+              <mxPoint x="241.49999999999997" y="280" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Жіберу» (деректер дұрыс)" plantUmlId="e_9" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Жіберу» (деректер дұрыс)" id="8hWvTxlDAYF0hS3_xBjG-11">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-4" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-6">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="92" y="14" as="offset" />
+              <Array as="points">
+                <mxPoint x="423.84000000000003" y="359" />
+              </Array>
+              <mxPoint x="305.5" y="329" as="sourcePoint" />
+              <mxPoint x="507.15" y="405" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Жіберу» (қате болса / alt)" plantUmlId="e_10" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Жіберу» (қате болса / alt)" id="8hWvTxlDAYF0hS3_xBjG-12">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-4" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-5">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="93" y="12" as="offset" />
+              <Array as="points">
+                <mxPoint x="30" y="359" />
+              </Array>
+              <mxPoint x="177.5" y="329" as="sourcePoint" />
+              <mxPoint x="195.34" y="405" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Түзетуге қайту» батырмасы" plantUmlId="e_11" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Түзетуге қайту» батырмасы" id="8hWvTxlDAYF0hS3_xBjG-13">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-5" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="111" y="8" as="offset" />
+              <Array as="points">
+                <mxPoint x="236.5" y="359" />
+              </Array>
+              <mxPoint x="287.34000000000003" y="405" as="sourcePoint" />
+              <mxPoint x="241.49999999999997" y="329" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Өтінімдер тізімі» батырмасы" plantUmlId="e_12" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Өтінімдер тізімі» батырмасы" id="8hWvTxlDAYF0hS3_xBjG-14">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-3" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-6">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-44" y="-6" as="offset" />
+              <Array as="points">
+                <mxPoint x="537.08" y="242" />
+                <mxPoint x="405.03999999999996" y="296.5" />
+                <mxPoint x="629.34" y="367" />
+              </Array>
+              <mxPoint x="537.08" y="204" as="sourcePoint" />
+              <mxPoint x="581.9" y="405" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Басты бетке» сілтемесі" plantUmlId="e_13" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Басты бетке» сілтемесі" id="8hWvTxlDAYF0hS3_xBjG-15">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-6" style="strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-3">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="2" y="-3" as="offset" />
+              <Array as="points">
+                <mxPoint x="656.65" y="367" />
+                <mxPoint x="640.5400000000001" y="296.5" />
+                <mxPoint x="640.5400000000001" y="242" />
+              </Array>
+              <mxPoint x="656.65" y="405" as="sourcePoint" />
+              <mxPoint x="577.9100000000001" y="204" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Есептер және профиль» батырмасы" plantUmlId="e_14" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Есептер және профиль» батырмасы" id="8hWvTxlDAYF0hS3_xBjG-16">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-3" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-7">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-65" y="-7" as="offset" />
+              <Array as="points">
+                <mxPoint x="691.86" y="234" />
+              </Array>
+              <mxPoint x="618.75" y="204" as="sourcePoint" />
+              <mxPoint x="950.21" y="280" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="«Басты бетке» сілтемесі" plantUmlId="e_15" plantUmlBaseStyle="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="«Басты бетке» сілтемесі" id="8hWvTxlDAYF0hS3_xBjG-17">
+          <mxCell edge="1" parent="8hWvTxlDAYF0hS3_xBjG-1" source="8hWvTxlDAYF0hS3_xBjG-7" style="strokeColor=#181818;fontColor=#000000;fontSize=11;html=1;labelBackgroundColor=#FFFFFF;labelPosition=right;align=left;endArrow=classicThin;endFill=1;fontFamily=Arial;curved=1;rounded=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="8hWvTxlDAYF0hS3_xBjG-3">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="146" y="25" as="offset" />
+              <Array as="points">
+                <mxPoint x="1045.87" y="234" />
+              </Array>
+              <mxPoint x="1045.87" y="280" as="sourcePoint" />
+              <mxPoint x="659.58" y="204" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="OAPThewarCyXhAkhoBlI" name="Страница-2">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" plantUmlData="{&#xa;  &quot;data&quot;: &quot;@startuml\nskinparam dpi 180\nskinparam shadowing true\nskinparam roundcorner 16\nskinparam defaultFontName Arial\nskinparam defaultFontSize 13\nskinparam card {\n  BackgroundColor #FFFFFF\n  BorderColor #1E40AF\n  BorderThickness 2\n}\n\ncard \&quot;&lt;size:16&gt;&lt;color:#1E40AF&gt;&lt;b&gt;Grant Repayment AI&lt;/b&gt;&lt;/color&gt;&lt;/size&gt;\\n&lt;color:#475569&gt;01. Жүйеге кіру экраны (Талап: Т1)&lt;/color&gt;\\n----\\n&lt;b&gt;ЖСН (iin — VARCHAR):&lt;/b&gt;\\n| &lt;#F8FAFC&gt;  040512600123                                              |\\n\\n&lt;b&gt;Электрондық пошта (email — VARCHAR):&lt;/b&gt;\\n| &lt;#F8FAFC&gt;  moldir@aues.kz                                            |\\n\\n&lt;b&gt;Пайдаланушы рөлі (role — Тізім):&lt;/b&gt;\\n| &lt;#F8FAFC&gt;  Грант алушы / Маман / Талдаушы / Әкімші          ▼  |\\n----\\n| &lt;#1E40AF&gt;            &lt;color:#FFFFFF&gt;&lt;b&gt;            Кіру            &lt;/b&gt;&lt;/color&gt;            |\\n\\n| &lt;#F8FAFC&gt;      &lt;color:#1E40AF&gt;&lt;b&gt;← Анықтамалық басты бетке қайту&lt;/b&gt;&lt;/color&gt;      |\&quot; as Login\n@enduml&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="a1Lr1p5UOMD-gy4AT0sw-33">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="n_0" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#1E40AF;shadow=1;strokeWidth=2;fontSize=13;fontFamily=Arial;" plantUmlBaseValue="" id="a1Lr1p5UOMD-gy4AT0sw-34">
+          <mxCell parent="a1Lr1p5UOMD-gy4AT0sw-33" style="rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#1E40AF;shadow=1;strokeWidth=2;fontSize=13;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="290" width="418" x="30" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font style=&quot;font-size:16px;&quot;&gt;&lt;font color=&quot;#1E40AF&quot;&gt;&lt;b&gt;Grant Repayment AI&lt;/b&gt;&lt;/font&gt;&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;01. Жүйеге кіру экраны (Талап: Т1)&lt;/font&gt;&lt;br&gt;&lt;hr style=&quot;border:none;border-top:1px solid #181818;margin:4px 0 5px;&quot;&gt;&lt;br&gt;&lt;b&gt;ЖСН (iin — VARCHAR):&lt;/b&gt;&lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;  040512600123                                              |&lt;br&gt; &lt;br&gt;&lt;b&gt;Электрондық пошта (email — VARCHAR):&lt;/b&gt;&lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;  moldir@aues.kz                                            |&lt;br&gt; &lt;br&gt;&lt;b&gt;Пайдаланушы рөлі (role — Тізім):&lt;/b&gt;&lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;  Грант алушы / Маман / Талдаушы / Әкімші          ▼  |&lt;br&gt;&lt;hr style=&quot;border:none;border-top:1px solid #181818;margin:4px 0 5px;&quot;&gt;&lt;br&gt;| &amp;lt;#1E40AF&amp;gt;            &lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;            Кіру            &lt;/b&gt;&lt;/font&gt;            |&lt;br&gt; &lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;      &lt;font color=&quot;#1E40AF&quot;&gt;&lt;b&gt;← Анықтамалық басты бетке қайту&lt;/b&gt;&lt;/font&gt;      |" plantUmlId="lbl_1" plantUmlBaseStyle="text;html=1;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;part=1;" plantUmlBaseValue="&lt;font style=&quot;font-size:16px;&quot;&gt;&lt;font color=&quot;#1E40AF&quot;&gt;&lt;b&gt;Grant Repayment AI&lt;/b&gt;&lt;/font&gt;&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;01. Жүйеге кіру экраны (Талап: Т1)&lt;/font&gt;&lt;br&gt;&lt;hr style=&quot;border:none;border-top:1px solid #181818;margin:4px 0 5px;&quot;&gt;&lt;br&gt;&lt;b&gt;ЖСН (iin — VARCHAR):&lt;/b&gt;&lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;  040512600123                                              |&lt;br&gt; &lt;br&gt;&lt;b&gt;Электрондық пошта (email — VARCHAR):&lt;/b&gt;&lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;  moldir@aues.kz                                            |&lt;br&gt; &lt;br&gt;&lt;b&gt;Пайдаланушы рөлі (role — Тізім):&lt;/b&gt;&lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;  Грант алушы / Маман / Талдаушы / Әкімші          ▼  |&lt;br&gt;&lt;hr style=&quot;border:none;border-top:1px solid #181818;margin:4px 0 5px;&quot;&gt;&lt;br&gt;| &amp;lt;#1E40AF&amp;gt;            &lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;            Кіру            &lt;/b&gt;&lt;/font&gt;            |&lt;br&gt; &lt;br&gt;| &amp;lt;#F8FAFC&amp;gt;      &lt;font color=&quot;#1E40AF&quot;&gt;&lt;b&gt;← Анықтамалық басты бетке қайту&lt;/b&gt;&lt;/font&gt;      |" id="a1Lr1p5UOMD-gy4AT0sw-35">
+          <mxCell parent="a1Lr1p5UOMD-gy4AT0sw-34" style="text;html=1;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;part=1;" vertex="1">
+            <mxGeometry height="290" width="406" x="6" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Jc1KlCEoP4zffwSNJiGN" name="Страница-3">
+    <mxGraphModel dx="1241" dy="677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" plantUmlData="{&#xa;  &quot;data&quot;: &quot;@startuml\ntop to bottom direction\nskinparam dpi 160\nskinparam shadowing false\nskinparam roundcorner 8\nskinparam defaultFontName Arial\nskinparam defaultFontSize 12\nskinparam nodesep 12\nskinparam ranksep 14\nskinparam packageStyle rectangle\n\npackage \&quot;02. Басты бет — Грант кабинеті (Талап: Т1, Т6)\&quot; #F8FAFC {\n  rectangle \&quot;&lt;color:#FFFFFF&gt;&lt;b&gt;Қош келдіңіз, Болатова Мөлдір!   |   ← Шығу&lt;/b&gt;&lt;/color&gt;\&quot; as h #1E40AF\n  rectangle \&quot;&lt;color:#FFFFFF&gt;&lt;b&gt;Хабарлама (Т6): №201 өтініміңіз бекітілді [approved]&lt;/b&gt;&lt;/color&gt;\&quot; as notif #16A34A\n  rectangle \&quot;&lt;b&gt;Грант #101 (grants):&lt;/b&gt; АЭжБУ • Ақпараттық жүйелер\\nГрант сомасы: 4 200 000 ₸ • Өтеу мерзімі: 36 ай\&quot; as card #F8FAFC\n  rectangle \&quot;&lt;color:#FFFFFF&gt;&lt;b&gt;[ + Өтеу өтінімін беру (Т2) ]&lt;/b&gt;&lt;/color&gt;\&quot; as b1 #1E40AF\n  rectangle \&quot;&lt;b&gt;[ Өтінімдер тізімі және ЖИ болжамы (Т4, Т5) ]&lt;/b&gt;\&quot; as b2 #F8FAFC\n  rectangle \&quot;&lt;b&gt;[ Аналитикалық есеп және профиль (Т7, Т8) ]&lt;/b&gt;\&quot; as b3 #F8FAFC\n\n  h -[hidden]-&gt; notif\n  notif -[hidden]-&gt; card\n  card -[hidden]-&gt; b1\n  b1 -[hidden]-&gt; b2\n  b2 -[hidden]-&gt; b3\n}\n@enduml&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="_QheYMua_aRahwNZ-7SV-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="02. Басты бет — Грант кабинеті (Талап: Т1, Т6)" plantUmlId="c_0" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#181818;verticalAlign=top;align=center;spacingTop=-4;fontSize=12;fontStyle=1;whiteSpace=wrap;shadow=0;fontFamily=Arial;" plantUmlBaseValue="02. Басты бет — Грант кабинеті (Талап: Т1, Т6)" id="_QheYMua_aRahwNZ-7SV-2">
+          <mxCell parent="_QheYMua_aRahwNZ-7SV-1" style="rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#181818;verticalAlign=top;align=center;spacingTop=-4;fontSize=12;fontStyle=1;whiteSpace=wrap;shadow=0;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="640" width="440" x="30" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;Қош келдіңіз, Болатова Мөлдір!   |   ← Шығу&lt;/b&gt;&lt;/font&gt;" plantUmlId="n_1" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;Қош келдіңіз, Болатова Мөлдір!   |   ← Шығу&lt;/b&gt;&lt;/font&gt;" id="_QheYMua_aRahwNZ-7SV-3">
+          <mxCell parent="_QheYMua_aRahwNZ-7SV-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="329" x="55.5" y="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;Хабарлама (Т6): №201 өтініміңіз бекітілді [approved]&lt;/b&gt;&lt;/font&gt;" plantUmlId="n_2" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#16A34A;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;Хабарлама (Т6): №201 өтініміңіз бекітілді [approved]&lt;/b&gt;&lt;/font&gt;" id="_QheYMua_aRahwNZ-7SV-4">
+          <mxCell parent="_QheYMua_aRahwNZ-7SV-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#16A34A;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="410" x="15" y="143" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;Грант #101 (grants):&lt;/b&gt; АЭжБУ • Ақпараттық жүйелер&lt;br&gt;Грант сомасы: 4 200 000 ₸ • Өтеу мерзімі: 36 ай" plantUmlId="n_3" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;Грант #101 (grants):&lt;/b&gt; АЭжБУ • Ақпараттық жүйелер&lt;br&gt;Грант сомасы: 4 200 000 ₸ • Өтеу мерзімі: 36 ай" id="_QheYMua_aRahwNZ-7SV-5">
+          <mxCell parent="_QheYMua_aRahwNZ-7SV-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="371" x="28.22" y="252" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;[ + Өтеу өтінімін беру (Т2) ]&lt;/b&gt;&lt;/font&gt;" plantUmlId="n_4" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;[ + Өтеу өтінімін беру (Т2) ]&lt;/b&gt;&lt;/font&gt;" id="_QheYMua_aRahwNZ-7SV-6">
+          <mxCell parent="_QheYMua_aRahwNZ-7SV-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="230" x="89.23" y="361" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;[ Өтінімдер тізімі және ЖИ болжамы (Т4, Т5) ]&lt;/b&gt;" plantUmlId="n_5" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;[ Өтінімдер тізімі және ЖИ болжамы (Т4, Т5) ]&lt;/b&gt;" id="_QheYMua_aRahwNZ-7SV-7">
+          <mxCell parent="_QheYMua_aRahwNZ-7SV-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="344" x="32.23" y="470" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;[ Аналитикалық есеп және профиль (Т7, Т8) ]&lt;/b&gt;" plantUmlId="n_6" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;b&gt;[ Аналитикалық есеп және профиль (Т7, Т8) ]&lt;/b&gt;" id="_QheYMua_aRahwNZ-7SV-8">
+          <mxCell parent="_QheYMua_aRahwNZ-7SV-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="332" x="38.23" y="579" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="xdyjRwi879OruQkTOcR7" name="Страница-4">
+    <mxGraphModel dx="1241" dy="677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" plantUmlData="{&#xa;  &quot;data&quot;: &quot;@startuml\ntop to bottom direction\nskinparam dpi 160\nskinparam shadowing false\nskinparam roundcorner 8\nskinparam defaultFontName Arial\nskinparam defaultFontSize 12\nskinparam nodesep 12\nskinparam ranksep 14\nskinparam packageStyle rectangle\n\npackage \&quot;03. Өтеу өтінімін беру формасы — Sequence (Талап: Т2, Т3, Т4)\&quot; #F8FAFC {\n  rectangle \&quot;&lt;color:#FFFFFF&gt;&lt;b&gt;Жаңа өтеу өтінімін тіркеу   |   ← Басты бетке&lt;/b&gt;&lt;/color&gt;\&quot; as h #1E40AF\n  rectangle \&quot;grant_id (Тізім / FK): Грант #101 — Ақпараттық жүйелер ▼\&quot; as f1 #F8FAFC\n  rectangle \&quot;request_type (Тізім): Жұмысқа орналасу туралы есеп ▼\&quot; as f2 #F8FAFC\n  rectangle \&quot;bin / org_id (Мәтін): 190540012345 (12 таңбалы БСН енгізіңіз)\&quot; as f3 #F8FAFC\n  rectangle \&quot;position (Мәтін): Junior Data Analyst\&quot; as f4 #F8FAFC\n  rectangle \&quot;start_date (Күн таңдағыш / DATE): 2026-09-01 [📅]\&quot; as f5 #F8FAFC\n  rectangle \&quot;&lt;color:#FFFFFF&gt;&lt;b&gt;submitted_at (DATE): 2026-11-30  |  Бастапқы status: pending&lt;/b&gt;&lt;/color&gt;\&quot; as f6 #F59E0B\n  rectangle \&quot;&lt;color:#FFFFFF&gt;&lt;b&gt;[ Өтінімді жіберу және ЖИ тәуекелін есептеу ]&lt;/b&gt;&lt;/color&gt;\&quot; as b1 #1E40AF\n\n  h -[hidden]-&gt; f1\n  f1 -[hidden]-&gt; f2\n  f2 -[hidden]-&gt; f3\n  f3 -[hidden]-&gt; f4\n  f4 -[hidden]-&gt; f5\n  f5 -[hidden]-&gt; f6\n  f6 -[hidden]-&gt; b1\n}\n@enduml&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="egOhcayrWPLiH5nlm0WU-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="03. Өтеу өтінімін беру формасы — Sequence (Талап: Т2, Т3, Т4)" plantUmlId="c_0" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#181818;verticalAlign=top;align=center;spacingTop=-4;fontSize=12;fontStyle=1;whiteSpace=wrap;shadow=0;fontFamily=Arial;" plantUmlBaseValue="03. Өтеу өтінімін беру формасы — Sequence (Талап: Т2, Т3, Т4)" id="egOhcayrWPLiH5nlm0WU-2">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-1" style="rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#181818;verticalAlign=top;align=center;spacingTop=-4;fontSize=12;fontStyle=1;whiteSpace=wrap;shadow=0;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="858" width="492" x="30" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;Жаңа өтеу өтінімін тіркеу   |   ← Басты бетке&lt;/b&gt;&lt;/font&gt;" plantUmlId="n_1" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;Жаңа өтеу өтінімін тіркеу   |   ← Басты бетке&lt;/b&gt;&lt;/font&gt;" id="egOhcayrWPLiH5nlm0WU-3">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="348" x="75.42" y="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="grant_id (Тізім / FK): Грант #101 — Ақпараттық жүйелер ▼" plantUmlId="n_2" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" plantUmlBaseValue="grant_id (Тізім / FK): Грант #101 — Ақпараттық жүйелер ▼" id="egOhcayrWPLiH5nlm0WU-4">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="49" width="426" x="36.42" y="143" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="request_type (Тізім): Жұмысқа орналасу туралы есеп ▼" plantUmlId="n_3" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" plantUmlBaseValue="request_type (Тізім): Жұмысқа орналасу туралы есеп ▼" id="egOhcayrWPLiH5nlm0WU-5">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="49" width="406" x="46.42" y="252" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="bin / org_id (Мәтін): 190540012345 (12 таңбалы БСН енгізіңіз)" plantUmlId="n_4" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" plantUmlBaseValue="bin / org_id (Мәтін): 190540012345 (12 таңбалы БСН енгізіңіз)" id="egOhcayrWPLiH5nlm0WU-6">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="49" width="462" x="15" y="361" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="position (Мәтін): Junior Data Analyst" plantUmlId="n_5" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" plantUmlBaseValue="position (Мәтін): Junior Data Analyst" id="egOhcayrWPLiH5nlm0WU-7">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="49" width="278" x="102.23" y="470" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="start_date (Күн таңдағыш / DATE): 2026-09-01 [📅]" plantUmlId="n_6" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" plantUmlBaseValue="start_date (Күн таңдағыш / DATE): 2026-09-01 [📅]" id="egOhcayrWPLiH5nlm0WU-8">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F8FAFC;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;" vertex="1">
+            <mxGeometry height="49" width="372" x="55.23" y="579" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;submitted_at (DATE): 2026-11-30  |  Бастапқы status: pending&lt;/b&gt;&lt;/font&gt;" plantUmlId="n_7" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F59E0B;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;submitted_at (DATE): 2026-11-30  |  Бастапқы status: pending&lt;/b&gt;&lt;/font&gt;" id="egOhcayrWPLiH5nlm0WU-9">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#F59E0B;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="440" x="22.99" y="688" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;[ Өтінімді жіберу және ЖИ тәуекелін есептеу ]&lt;/b&gt;&lt;/font&gt;" plantUmlId="n_8" plantUmlBaseStyle="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" plantUmlBaseValue="&lt;font color=&quot;#FFFFFF&quot;&gt;&lt;b&gt;[ Өтінімді жіберу және ЖИ тәуекелін есептеу ]&lt;/b&gt;&lt;/font&gt;" id="egOhcayrWPLiH5nlm0WU-10">
+          <mxCell parent="egOhcayrWPLiH5nlm0WU-2" style="rounded=1;absoluteArcSize=1;arcSize=8;strokeWidth=1;fillColor=#1E40AF;strokeColor=#181818;whiteSpace=wrap;fontSize=12;shadow=0;fontFamily=Arial;html=1;" vertex="1">
+            <mxGeometry height="49" width="359" x="63.49" y="797" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
