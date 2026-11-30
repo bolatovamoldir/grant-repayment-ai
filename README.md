@@ -30,4 +30,32 @@
 - [DFD: 1-деңгейлі диаграмма](docs/analysis/dfd-level1.png) ([drawio](docs/analysis/dfd-level1.drawio))
 - [ERD: деректер қорының моделі](docs/database/erd.png) ([drawio](docs/database/erd.drawio))
 - [SQL: деректер қорының схемасы және сұраныстар](docs/database/schema.sql)
-- [SQL: сұраныстар нәтижесі](docs/database/query-results.png)
+- [SQL: сұраныстар нәтижесі](docs/database/query-results.png)- [Навигация диаграммасы](docs/ui/navigation.png) ([drawio](docs/ui/navigation.drawio))
+- [01. Кіру экраны](docs/ui/screens/01-login.png) ([drawio](docs/ui/screens/01-login.drawio))
+- [02. Басты бет (Грант кабинеті)](docs/ui/screens/02-home.png) ([drawio](docs/ui/screens/02-home.drawio))
+- [03. Өтеу өтінімін беру формасы (Sequence)](docs/ui/screens/03-request-form.png) ([drawio](docs/ui/screens/03-request-form.drawio))
+- [04. Қате хабарламасы (Sequence alt)](docs/ui/screens/04-error-state.png) ([drawio](docs/ui/screens/04-error-state.drawio))
+- [05. Өтінімдер тізімі және ЖИ тәуекел бағасы](docs/ui/screens/05-requests-list.png) ([drawio](docs/ui/screens/05-requests-list.drawio))
+- [06. Аналитикалық есеп және профиль](docs/ui/screens/06-analytics-profile.png) ([drawio](docs/ui/screens/06-analytics-profile.drawio))
+- [Интерфейсті бағалау есебі](docs/ui/evaluation.md)
+
+### Түстер палитрасы және `status` мәндерінің түстер кестесі
+
+| Түс атауы | HEX коды | Қолданылу мақсаты / `schema.sql` `status` мәні |
+|-----------|----------|----------------------------------------------|
+| Көк (Primary) | `#1E40AF` | Негізгі әрекет батырмалары мен экран тақырыптары |
+| Бейтарап сұр-ақ | `#F8FAFC` | Фон, енгізу өрістері және ақпараттық карточкалар |
+| Сары (Warning) | `#F59E0B` | `repayment_requests.status = 'pending'` (Қарауда / күтуде) |
+| Жасыл (Success) | `#16A34A` | `repayment_requests.status = 'approved'` (Бекітілген өтінім) |
+| Қызыл (Danger) | `#DC2626` | `repayment_requests.status = 'rejected'` (Қабылданбаған) және тексеру қателері |
+
+### Экрандар, талаптар және деректер қорының сәйкестік кестесі
+
+| Экран | Талап (README) | Кесте (`schema.sql`) | Бағандар |
+|-------|----------------|----------------------|----------|
+| `01. Кіру экраны` | Т1 | `users` | `iin`, `email`, `role` |
+| `02. Басты бет (Грант кабинеті)` | Т1, Т6 | `grants`, `repayment_requests` | `grant_id`, `university`, `specialty`, `grant_amount`, `required_months`, `status` |
+| `03. Өтеу өтінімін беру формасы` | Т2, Т3, Т4 | `repayment_requests`, `graduate_organizations` | `grant_id`, `request_type`, `submitted_at`, `status`, `org_id`, `position`, `start_date` |
+| `04. Қате хабарламасы (alt)` | Т3 | `organizations`, `graduate_organizations` | `bin`, `start_date` |
+| `05. Өтінімдер тізімі және ЖИ болжамы` | Т4, Т5, Т6 | `users`, `grants`, `repayment_requests`, `risk_predictions` | `full_name`, `specialty`, `request_type`, `status`, `risk_level`, `risk_score` |
+| `06. Аналитикалық есеп және профиль` | Т7, Т8 | `repayment_requests`, `users` | `status`, `full_name`, `iin`, `email`, `role` |
