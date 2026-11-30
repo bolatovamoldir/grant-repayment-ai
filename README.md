@@ -30,7 +30,12 @@
 - [DFD: 1-деңгейлі диаграмма](docs/analysis/dfd-level1.png) ([drawio](docs/analysis/dfd-level1.drawio))
 - [ERD: деректер қорының моделі](docs/database/erd.png) ([drawio](docs/database/erd.drawio))
 - [SQL: деректер қорының схемасы және сұраныстар](docs/database/schema.sql)
-- [SQL: сұраныстар нәтижесі](docs/database/query-results.png)- [Навигация диаграммасы](docs/ui/navigation.png) ([drawio](docs/ui/navigation.drawio))
+- [SQL: сұраныстар нәтижесі](docs/database/query-results.png)
+
+## Интерфейс
+
+### Навигация және экран макеттері
+- [Навигация диаграммасы](docs/ui/navigation.png) ([drawio](docs/ui/navigation.drawio))
 - [01. Кіру экраны](docs/ui/screens/01-login.png) ([drawio](docs/ui/screens/01-login.drawio))
 - [02. Басты бет (Грант кабинеті)](docs/ui/screens/02-home.png) ([drawio](docs/ui/screens/02-home.drawio))
 - [03. Өтеу өтінімін беру формасы (Sequence)](docs/ui/screens/03-request-form.png) ([drawio](docs/ui/screens/03-request-form.drawio))
